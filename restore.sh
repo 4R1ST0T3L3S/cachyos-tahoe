@@ -15,8 +15,11 @@ while read -r kind rel; do
     new)   rm -rf "$dst"; echo "  quitado   ~/$rel" ;;
   esac
 done < "$B/MANIFEST"
-if [[ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]]; then
+# Apply now, but only to the session of the HOME that was restored.
+if [[ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" && "$HOME" == "$(getent passwd "$USER" | cut -d: -f6)" ]]; then
   hyprctl reload >/dev/null || true
+  # Restart the bar from whatever config is back (a menu bar must not just vanish).
   pkill -x qs 2>/dev/null || true
+  [[ -f "$HOME/.config/quickshell/shell.qml" ]] && { setsid qs >/dev/null 2>&1 < /dev/null & }
 fi
 echo "Hecho. Cierra sesión y vuelve a entrar."

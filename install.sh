@@ -80,7 +80,9 @@ kw() { run kwriteconfig6 "$@"; }
 step "Comprobaciones"
 [[ $EUID -eq 0 ]] && die "ejecútalo con tu usuario, no como root (pedirá sudo cuando haga falta)."
 have pacman || die "solo funciona en CachyOS / Arch Linux (no encuentro pacman)."
-IN_HYPR=0; [[ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]] && IN_HYPR=1
+# Only touch the running session when installing into the real HOME of this user.
+IN_HYPR=0
+[[ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" && "$HOME" == "$(getent passwd "$USER" | cut -d: -f6)" ]] && IN_HYPR=1
 if pacman -Q hyprland >/dev/null 2>&1; then
   hv="$(pacman -Q hyprland | awk '{print $2}')"
   [[ "$(vercmp "$hv" 0.57)" -lt 0 ]] && die "hace falta Hyprland 0.57 o superior (config en Lua); tienes $hv. Actualiza con: sudo pacman -Syu"
