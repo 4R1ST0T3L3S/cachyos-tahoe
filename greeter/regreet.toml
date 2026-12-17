@@ -1,0 +1,22 @@
+# ReGreet, macOS 26 Tahoe look matching hyprlock. Installed by cachyos-tahoe.
+# Only the password is asked: the last user and session are reused.
+skip_selection = true
+[background]
+path = "/usr/local/share/regreet/fondo-login.png"
+fit = "Cover"
+[GTK]
+application_prefer_dark_theme = true
+cursor_theme_name = "Adwaita"
+font_name = "Inter 11"
+icon_theme_name = "Adwaita"
+theme_name = "Adwaita"
+[commands]
+reboot = ["systemctl", "reboot"]
+poweroff = ["systemctl", "poweroff"]
+[appearance]
+greeting_msg = ""
+[widget.clock]
+format = "<span font_family='Inter' weight='500' size='22pt' foreground='#ffffffdd'>%A, %-d de %B</span>\n<span font_family='Inter Display' weight='600' size='104pt' foreground='#ffffffd0'>%H:%M</span>"
+resolution = "1s"
+label_width = 700
+locale = "es_ES"

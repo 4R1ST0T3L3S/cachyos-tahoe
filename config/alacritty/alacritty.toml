@@ -1,0 +1,42 @@
+# Alacritty, macOS 26 Tahoe: Terminal.app palette on Liquid Glass.
+[window]
+padding = { x = 14, y = 12 }
+decorations = "None"
+opacity = 0.72
+blur = true
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+size = 11.5
+
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#e6e6e6"
+
+[colors.cursor]
+text = "#1e1e1e"
+cursor = "#e6e6e6"
+
+[colors.selection]
+text = "CellForeground"
+background = "#3f638b"
+
+[colors.normal]
+black   = "#1e1e1e"
+red     = "#ff453a"
+green   = "#32d74b"
+yellow  = "#ffd60a"
+blue    = "#0a84ff"
+magenta = "#bf5af2"
+cyan    = "#64d2ff"
+white   = "#d0d0d0"
+
+[colors.bright]
+black   = "#6e6e73"
+red     = "#ff6961"
+green   = "#5de06f"
+yellow  = "#ffe04d"
+blue    = "#409cff"
+magenta = "#da8fff"
+cyan    = "#8ce0ff"
+white   = "#ffffff"

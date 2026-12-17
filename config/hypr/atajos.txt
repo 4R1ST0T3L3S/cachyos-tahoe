@@ -1,0 +1,25 @@
+Super + Espacio        Buscar y abrir apps (escribe el nombre)
+Super + Enter          Terminal (Alacritty)
+Super + B              Navegador (Firefox)
+Super + E              Archivos (Dolphin)
+Super + W              Cerrar la ventana
+Super + F              Pantalla completa
+Super + T              Ventana flotante / en mosaico
+Super + J              Partir en horizontal / vertical
+Alt + Tab              Cambiar de ventana (mantén Alt, Tab avanza)
+Alt + Mayús + Tab      Cambiar de ventana hacia atrás
+Alt + Esc              Cancelar el cambio de ventana
+Super + flechas        Pasar a la ventana de al lado
+Super + 1 … 0          Ir al escritorio 1 … 10
+Super + Mayús + 1 … 0  Mandar la ventana al escritorio 1 … 10
+Super + rueda ratón    Escritorio siguiente / anterior
+3 dedos a los lados    Cambiar de escritorio (touchpad)
+Super + clic izquierdo Arrastrar ventana
+Super + clic derecho   Cambiar el tamaño
+Super + S              Cajón oculto (abrir / cerrar)
+Super + Mayús + S      Guardar la ventana en el cajón oculto
+Impr Pant              Captura de una zona (se copia)
+Mayús + Impr Pant      Captura de toda la pantalla (a Imágenes)
+Super + Esc            Bloquear
+Super + Mayús + Esc    Cerrar la sesión
+Super + K              Esta lista (Esc para salir)
