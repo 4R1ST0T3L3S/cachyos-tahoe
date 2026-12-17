@@ -4,7 +4,15 @@
    Glyphs appear on all three when hovering any; grey when the window is
    inactive. */
 
+/* Left side, close / minimise / zoom, whatever button layout GTK reports
+   (KDE's settings daemon can rewrite it to the right). */
+#TabsToolbar > .titlebar-buttonbox-container,
+#nav-bar > .titlebar-buttonbox-container { order: -1 !important; }
 .titlebar-buttonbox-container { align-items: center !important; }
+.titlebar-buttonbox .titlebar-close { order: 1 !important; }
+.titlebar-buttonbox .titlebar-min   { order: 2 !important; }
+.titlebar-buttonbox .titlebar-max,
+.titlebar-buttonbox .titlebar-restore { order: 3 !important; }
 .titlebar-buttonbox {
   gap: 10px !important;
   padding-inline: 8px 8px !important;

@@ -192,6 +192,12 @@ if ((!DRY)); then
   done < "$HOME/.local/share/color-schemes/MacTahoeDark.colors"
 fi
 
+# Window buttons on the left (close, minimise, zoom). KDE's settings daemon copies
+# this into GTK's button layout whenever a KDE app starts, so set it at the source.
+save "$HOME/.config/kwinrc"
+kw --file kwinrc --group org.kde.kdecoration2 --key ButtonsOnLeft "XIA"
+kw --file kwinrc --group org.kde.kdecoration2 --key ButtonsOnRight ""
+
 # Konsole: macOS profile, no menu bar or toolbars. Toolbars can only be hidden
 # for good with a kxmlgui override of Konsole's own .rc files (same version).
 save "$HOME/.config/konsolerc"
